@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "TCS",
+    "location": "Hyderabad",
+    "industry": "Software Development",
+    "employees": 25000
+  },
+  {
+    "id": 2,
+    "name": "Bajaj",
+    "location": "Bangalore",
+    "industry": "Automobile",
+    "employees": 1200
+  },
+  {
+    "id": 3,
+    "name": "Kotak",
+    "location": "Pune",
+    "industry": "Banking",
+    "employees": 4000
+  },
+  {
+    "id": 4,
+    "name": "Infosys",
+    "location": "Chennai",
+    "industry": "IT Services",
+    "employees": 15000
+  },
+  {
+    "id": 5,
+    "name": "Wipro",
+    "location": "Bangalore",
+    "industry": "Software Development",
+    "employees": 18000
+  },
+  {
+    "id": 6,
+    "name": "HDFC Bank",
+    "location": "Mumbai",
+    "industry": "Banking",
+    "employees": 22000
+  },
+  {
+    "id": 7,
+    "name": "Reliance Industries",
+    "location": "Mumbai",
+    "industry": "Oil & Gas",
+    "employees": 30000
+  },
+  {
+    "id": 8,
+    "name": "Zomato",
+    "location": "Gurgaon",
+    "industry": "Food Delivery",
+    "employees": 5000
+  },
+  {
+    "id": 9,
+    "name": "Flipkart",
+    "location": "Bangalore",
+    "industry": "E-Commerce",
+    "employees": 9000
+  },
+  {
+    "id": 10,
+    "name": "Ola Cabs",
+    "location": "Hyderabad",
+    "industry": "Transportation",
+    "employees": 8000
+  },
+  {
+    "id": 11,
+    "name": "Mahindra & Mahindra",
+    "location": "Chennai",
+    "industry": "Automobile",
+    "employees": 7000
+  },
+  {
+    "id": 12,
+    "name": "Swiggy",
+    "location": "Bangalore",
+    "industry": "Food Delivery",
+    "employees": 6000
+  },
+  {
+    "id": 13,
+    "name": "Deloitte",
+    "location": "Hyderabad",
+    "industry": "Consulting",
+    "employees": 12000
+  },
+  {
+    "id": 14,
+    "name": "Amazon India",
+    "location": "Hyderabad",
+    "industry": "E-Commerce",
+    "employees": 25000
+  },
+  {
+    "id": 15,
+    "name": "HCL Technologies",
+    "location": "Noida",
+    "industry": "IT Services",
+    "employees": 17000
+  }
+]
